@@ -1,3 +1,18 @@
+# [Ruby SDL3 Bindings](https://github.com/vaiorabbit/sdl3-bindings) version of [Down](https://github.com/yhara/down)
+
+## How to run
+
+    > bundle install
+    > ruby down.rb
+
+## License
+
+* Original codes/resources: MIT
+* SDL3 binaries: See 'third_party/SDL3/LICENSE.md'
+* 'sdl_compat.rb': zlib/libpng
+
+---
+
 Down!!
 ======
 

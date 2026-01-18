@@ -131,7 +131,7 @@ Menus can be nested when Proc is specified as options.
 
 =end
 
-require "sdl"
+require_relative "sdl_compat"
 
 class Conf
 

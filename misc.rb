@@ -132,7 +132,7 @@ class Sound
     @damage   = SDL::Mixer::Wave.load("sound/damage.wav")
     @spank    = SDL::Mixer::Wave.load("sound/spank.wav")
     @break    = SDL::Mixer::Wave.load("sound/break.wav")
-    @bgm = SDL::Mixer::Music.load("sound/dark3.it")
+    @bgm = SDL::Mixer::Music.load("sound/dark3.ogg")
   end
   attr_reader :channels
   attr_reader :foot,:gameover,:muteki,:getpara,:getomori,:damage,:spank,:break,:bgm

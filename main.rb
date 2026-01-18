@@ -2,14 +2,13 @@
 # main.rb
 #
 
-require 'sdl'
+require_relative 'sdl_compat'
 require 'fileutils'
-require 'version.rb'
-require 'title.rb'
-require 'conf.rb'
-require 'game.rb'
-require 'misc.rb'
-
+require_relative 'version.rb'
+require_relative 'title.rb'
+require_relative 'conf.rb'
+require_relative 'game.rb'
+require_relative 'misc.rb'
 #---------------------------------------------------------------------
 # Save/load game data using Marshal.dump
 # (Note: Marshal format may be incompatible between Ruby versions!)

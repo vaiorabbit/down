@@ -75,6 +75,9 @@ class Title
         @font.drawBlendedUTF8(@screen, s, x, 300+i*50, *color)
       end
       
+      s = "(sdl3-bindings port by vaiorabbit 2026)"
+      @font.drawBlendedUTF8(@screen, s, (@screen.w - @font.textSize(s)[0])/2, 450, *COL_NORMAL)
+
       @screen.flip
     end
   end
@@ -83,7 +86,7 @@ end
 
 #test
 if __FILE__==$0 then
-  require 'sdl'
+  require_relative 'sdl_compat'
   SDL.init(SDL::INIT_VIDEO|SDL::INIT_AUDIO)
   screen = SDL::setVideoMode(640,480,16,SDL::SWSURFACE)
   SDL::TTF.init

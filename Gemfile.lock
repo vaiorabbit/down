@@ -1,10 +1,19 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    rubysdl (2.2.0)
+    ffi (1.17.3-x64-mingw-ucrt)
+    sdl3-bindings (1.0.0)
+      ffi (~> 1.16)
 
 PLATFORMS
-  ruby
+  x64-mingw-ucrt
 
 DEPENDENCIES
-  rubysdl
+  sdl3-bindings
+
+CHECKSUMS
+  ffi (1.17.3-x64-mingw-ucrt) sha256=5f1d7d067a9a1058ad183dba25b05557cd51c85fc1768c49338eabc1cf242d7c
+  sdl3-bindings (1.0.0) sha256=1645181012421e70cb66d5df56236977c545e46bca144994fbbe173e9d751467
+
+BUNDLED WITH
+  4.0.3

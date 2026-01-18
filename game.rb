@@ -2,10 +2,10 @@
 # game.rb
 #
 
-require 'misc.rb'
-require 'field.rb'
-require 'hito.rb'
-require 'other.rb'
+require_relative 'misc.rb'
+require_relative 'field.rb'
+require_relative 'hito.rb'
+require_relative 'other.rb'
 require 'singleton'
 
 #debug flags
@@ -434,7 +434,7 @@ end
 
 #test
 if __FILE__ == $0 then
-  require 'sdl'
+  require_relative 'sdl_compat'
   VER="??"
   
   #init view

@@ -1,3 +1,3 @@
 source "https://rubygems.org"
 
-gem "rubysdl"
+gem "sdl3-bindings"
